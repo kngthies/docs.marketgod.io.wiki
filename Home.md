@@ -10,7 +10,7 @@ Whether you are new to the MarketGod Indicator or a seasoned veteran, we appreci
 Once your have purchased access to MarketGod, Follow us on our social platforms. This is how we keep users up to date on the latest updates and changes.
 Secondly, add the following Email Address to your Contacts + Whitelisted Domains "Eric Thies, admin@marketgod.io". This is your main point of contact for administrative and support related issues.
 
-> Watch and review our** [**tutorials**](https://docs.marketgod.io/guides/guide/tutorials#how-to-find-marketgod)**, and other resources provided on this site. It is ever changing and we update it frequently.
+> Watch and review our [**tutorials**](https://docs.marketgod.io/guides/guide/tutorials#how-to-find-marketgod), and other resources provided on this site. It is ever changing and we update it frequently.
 
 ## User Requirements
 Before we can add you to MarketGod for Tradingview on Tradingview.com, we require the following from all our users.
