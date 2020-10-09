@@ -37,34 +37,32 @@ In the event you are not redirected to our registration, we also email the link 
 When providing the information requested on the form, please be sure to double check your Tradingview Username. The management system we have available to us from Tradingview is case-sensitive, making it that much more important you verify your username prior to submitting the form
 ## How to Find Your Tradingview Username
 1. Go to [https://www.tradingview.com/](https://www.tradingview.com/)
-2. Log-In, if you haven't already
+2. Once you have made it to Tradingview, log into your account, if you haven't already
 3. Go to [https://www.tradingview.com/u/](https://www.tradingview.com/u/)
 4. The user name that appears on the profile in front of you is your username
 
-
 ## MarketGod Indicator Access Confirmation
 **Your access to MarketGod will be confirmed via notification from Tradingview.com. Below, we walk through each step that needs to be taken to find the notification.** 
-
 1. After submitting the user registration form, please allow up to 6 hours to be on the tool. We have an automated system and expect your permissions to be granted within 5-10 minutes of submitting, but we ask for the longer period of time in the event the system has an error or there is a reason for the change. 
 
 2. You will know that you have been granted access to the MarketGod indicator by two methods: Tradingview will alert you in your sidebar account notifications. You will also see a new section of "Invite-Only" scripts appear in your public indicator library, once you refresh and update the cached info on your browser. 
 
->> PLEASE NOTE THAT THE RED LOCKS NEXT TO THE INDICATOR ARE PRESENT REGARDLESS IF PERMISSION IS GRANTED OR NOT. They change to green after you have successfully ADDED the tool to your chart. 
-
->>> If you find yourself waiting multiple hours without gaining access to the indicator,** [**please email our team**](mailto:admin@marketgod.io) **with a copy of your receipt and we will plan accordingly from there! 
+> PLEASE NOTE THAT THE RED LOCKS NEXT TO THE INDICATOR ARE PRESENT REGARDLESS IF PERMISSION IS GRANTED OR NOT. They change to green after you have successfully ADDED the tool to your chart. 
+> If you find yourself waiting multiple hours without gaining access to the indicator,** [**please email our team**](mailto:admin@marketgod.io) **with a copy of your receipt and we will plan accordingly from there! 
 
 ### How To Find the MarketGod Indicator and Add to Your Chart on Tradingview 
-
 GIF Tutorial: https://imgur.com/gallery/71UMCWT
 
-1. [**Login to your account on Tradingview**](https://tradingview.com)
+1. [Log into to your account on Tradingview](https://tradingview.com)
 2. From the homepage, click on ‘Chart’ in the top navigation bar.Select “Indicators” on the top-center-middle panel:
 3. In the indicator library, you will notice your tradingview account will now have a "invite only" section on the left-hand side. The indicator and strategy will both be available to you, and will look as the photo below 
 
-> **Be Sure to choose the MarketGod for Tradingview \[study\]  published by user MarketGodx. 
->> TVMARKETGOD is a previous account we needed to reset due to constraints on automated user adds we wanted to sidestep.
+> Be Sure to choose the MarketGod for Tradingview \[study\]  published by user MarketGodx. 
+> TVMARKETGOD is a previous account we needed to reset due to constraints on automated user adds we wanted to sidestep.
+
 By now, you should have successfully added the MarketGod Indicator to your charts on Tradingview.com. 
 For additional assistance before continuing, please email <a href="mailto:admin@marketgod.io">our team</a>
+***
 
 # Using the MarketGod Indicator 
 ## Recommendations for using the MarketGod Indicator and how to maximize your study & strategy effectively
@@ -89,6 +87,10 @@ GIF Tutorial: https://i.imgur.com/V03AD6H.gifv
 
 ## Removing NA Values 
 GIF Tutorial: https://i.imgur.com/73xGnNs.gifv
+
+1. From the main tradingview chart on your screen, navigate to chart settings by selecting the settings pinwheel in the bottom right corner of the chart, or alternatively you can left click on the chart and find the settings option at the bottom. 
+2. From the chart settings panel, select the "appearance" tab 
+3 
 
 ## Customization and Personalized Appearances
 MarketGod Users can adjust the overall appearance of the indicator as they use it. For a full list on why can be customized on tradingview.com in entirety, please see the references to tradingview.com, and note this applies to every indicator in strategy that users can add from the public library
