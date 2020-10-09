@@ -746,20 +746,13 @@ No.
 ## What Is MarketGod and MarketGod Trading?
 MarketGod Trading is an organization committed to better enabling retail traders on their road to success. Our offering is a technical indicator that can be accessed via third party partners, like [tradingview.com](http://tradingview.com/), to ultimately suggest when our users should buy and sell a given security or financial market.
 
-## Where Can We Buy MarketGod Access?
+## Where Can We Buy Access to MarketGod for Tradingview? 
+1. [MarketGod For Tradingview](https://marketgodx.com/buy)
+2. [Card Payment](https://checkout.marketgod.io/#)
+3. [Crypto Payment](https://marketgodx.com/crypto-checkout)
 
-MarketGod For [Tradingview](https://marketgodx.com/tradingview) One Time Payment
-
-[Card Payment](https://marketgod.io/faq/#)
-
-[Crypto Payment](https://marketgodx.net/crypto-checkout)
-
-MarketGod for [TrendSpider](http://trendspider.com/)(Coming 2021)
-
-All billing is handled by TrendSpider and MarketGod is included
-
-## Which Markets Can I Apply Marketgod To?
-We've designed MarketGod to work on all of them. If a ticker is available on our partners site, we can analyze the data and apply the algorithm. This includes, but. is not limited to
+## Which Markets Can I Apply Marketgod On?
+*We've designed MarketGod to work on all of them. If a ticker is available on our partners site, we can analyze the data and apply the algorithm. This includes, but. is not limited to*
 * Equities
 * Commodities
 * FOREX
@@ -770,31 +763,30 @@ We've designed MarketGod to work on all of them. If a ticker is available on our
 
 Ultimately, if you're a fan of finance, we have a solution for you. Our Financial Service is well known and the benefits towards your overall investing success will be clear.
 
-## How Do I Find MarketGod?
+## How Do I Find MarketGod once On Tradingview?
 * Please See Our Tutorials segment of this user guide. 
 
 ## What Comes With My MarketGod Purchase?
-[_**MarketGod for Tradingview Includes**_](https://marketgodx.com/tradingview)
-* MarketGod for Tradingview \[study\] 
-* MarketGod for Tradingview \[strategy\] 
+[MarketGod for Tradingview Includes](https://marketgodx.com/tradingview)
+1. MarketGod for Tradingview \[study\] 
+2. MarketGod for Tradingview \[strategy\] 
 
 ## What Can I Use  For Free?
-**Regardless if you are a MarketGod customer/user, all traders on tradingview.com can access these tools we have published** 
+*Regardless if you are a MarketGod customer/user, all traders on tradingview.com can access these tools we have published*
 * [MarketGod Visuals](https://marketgodx.com/free-visual-add-on)
 * [Market EKG](https://tradingview.com/u/KingThies_)
 * [RSI Divergence](http://tradingview.com/u/KingThies_)
 
 ## Do You Accept Crypto Payment?
-* We accept all cryptocurrencies from all countries. By design, you may notice from time to time our cryptocurrency prices are significantly lower than the card payment.
+*We accept all cryptocurrencies from all countries. By design, you may notice from time to time our cryptocurrency prices are significantly lower than the card payment.*
 * [Pay with crypto](https://marketgodx.com/crypto-checkout)
 
 ## Is There An Affiliate Program?
-* Yes
-**Register following this link**
-https://marketgodx.com/register-affiliate-bd4f6
+*Yes, Register following this link*
+[Affiliate Registration](https://marketgodx.com/register-affiliate-bd4f6)
 
 ## How Are We Supposed To Use Marketgod?**
-Please see our comprehensive \(and growing\) collection of [User-Guides](http://www.docs.marketgod.io/) and more.
+Please see our comprehensive \(and growing\) collection of [User-Guides](http://www.docs.marketgod.io/)and more.
 
 ## How Do We Set Up Marketgod?
 
@@ -806,20 +798,20 @@ Please be sure you have provided us with your username for [Tradingview](https:/
 1. If you have Please check you have refreshed your browser, and move on to the nextstep.
 2. If you have not Please Email us your order confirmation, along with your [Tradingview](https://marketgodx.com/tradingview) Username, to admin@marketgod.io
 
-**Please allow up to 8 hours for your order to be processed.** [**Tradingview**](https://marketgodx.com/tradingview) **does not allow automation on their permissions lists and we are limited to only using manual add/remove. Weekends and holidays may be slower.**
-
-If you are not on the tool after 12 hours, please email us a reminder at admin@marketgod.io
+How Long Does it Take to be added to the MarketGod Permissions List?
+*Please allow up to 12 hours for your order to be processed.* [Tradingview](https://marketgodx.com/tradingview) 
+*Weekends and holidays may be slower.*
+**If you are not on the tool after 12 hours, please email us a reminder at admin@marketgod.io**
 
 ## Is there a best time frame to use this?
+[Addressed on the suggested uses linked here](https://marketgod.io/suggested-uses)
 
-[Addressed on the suggested uses linked here  ](https://marketgod.io/suggested-uses)Does candle type matter? Do I have to use Heiken Ashi candles?
-
+## candle type matter? Do I have to use Heiken Ashi candles?
 [Addressed on the suggested uses linked here](https://websites.godaddy.com/suggested-uses)
 
 ## Which Alert Setting is Best? Once Per Bar?
 Once per bar is correct.
-And if you haven't received an alert on the 1D frame yet, that's because the Market isn't offering any trades MarketGod deems as risky worthy. This is a good thing.
-View the support item on Tradingview Support links for more info 
+And if you haven't received an alert on the 1D frame yet, that's because the Market isn't offering any trades MarketGod deems as risky worthy. This is a good thing. View the support item on Tradingview Support links for more info 
 
 ## It Seems that my Alerts Disappear Before the Period Closes - Why? 
 As mentioned in suggested uses, we advise waiting until the prior period has closed for confirmation.
@@ -841,7 +833,6 @@ New Users are recommended to Use MarketGodx for Tradingview, which you can find 
 Still try adding the tools after refreshing the browser. The red lock updates once you've accessed a tool, not just gained access to it.
 
 ## Why are my labels only showing up on part of the chart? 
-
 Seeing this or something similar below on your charts? It may happen when switching between 'plots' and 'labels' due to trading view's limitation on labels  that are allowed on a given chart. 
 
 Simply put, the more authors with visuals on charts takes more server space and creates slower environments for users. So they limit the visuals to keep the servers as fast as traders need. 
@@ -849,8 +840,7 @@ Simply put, the more authors with visuals on charts takes more server space and 
 **To solve this, we recommend changing the time frame, zooming in, or reducing the frequency in alerts by changing the filter settings to a higher number. You may also replace the label options with normal plots again.** 
 
 ## Can I use these indicators with a free TradingView account?
-
-You can use all of our indicators with a free account, but keep in mind, with a free account you can only set up one live alert and only have up to three indicators on your chart active at one time. With a Pro account, you can set up multiple alerts and have up to 10 indicators on your chart at one time. I recommend a PRO+ account which will give you more than enough alerts and indicators on your chart. You can view the TV membership options at [www.TradingView.com/gopro](https://www.tradingview.com/gopro/)
+You can use all of our indicators with a free account, but keep in mind, with a free account you can only set up one live alert and only have up to three indicators on your chart active at one time. With a Pro account, you can set up multiple alerts and have up to 10 indicators on your chart at one time. I recommend a PRO+ account which will give you more than enough alerts and indicators on your chart. You can view the [Tradingview membership options here](https://www.tradingview.com/gopro/).
 
 ## Do you have indicators coded for MT4?
 Our indicators only work on TradingView at the moment. There are some plans to code them for MT4 and MT5 but we don't have an ETA on that.  
